@@ -1,3 +1,6 @@
+Project description:
+- Creates a mesh library (i.e. scalp surface for each MRI scan). This step is a pre-requisite for using an MRI database in MEMES. https://github.com/Macquarie-MEG-Research/MEMES
+
 MRI databases to work on:
 - SWU SLIM (Chinese database, 500+ T1 structural)
 - Cam-CAN (applied for access on 31 Aug, can take up to 4 weeks)
