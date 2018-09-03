@@ -1,3 +1,7 @@
+MRI databases to work on:
+- SWU SLIM (Chinese database, 500+ T1 structural)
+- Cam-CAN (applied for access on 31 Aug, can take up to 4 weeks)
+
 ## Fri 24 Aug, 10am
 First meeting with PACE students (Josh & Emily, both are CogSci undergrads).  
 Intros, overview of project, explain task (first step is marking fiducials) & demo, tour of department.
