@@ -18,12 +18,27 @@ Intros, overview of project, explain task (first step is marking fiducials) & de
 - find out about lab induction (Lesley: not needed)
 
 **My progress:**
+1. Which side is left and which side is right?  
+A: Nifti format uses the RAS orientation:
+     - The x-axis increases from left to right _[also confirmed by authors of the database]_  
+     - The y-axis increases from posterior to anterior  
+     - The z-axis increases from inferior to superior  
+https://brainder.org/2012/09/23/the-nifti-file-format/  
+http://www.fieldtriptoolbox.org/faq/how_are_the_different_head_and_mri_coordinate_systems_defined  
 
+2. Warning: the estimated units are not very decisive, assuming that the units are "mm"  
+A: The information on units is contained in mri.hdr.niftihdr.xyzt_units (where "mri" is the output of ft_read_mri). Here the unit is "mm" - so all good.  
+How to read the xyzt_units field? (see comments section for a detailed example)  
+https://brainder.org/2012/09/23/the-nifti-file-format/
+
+**Questions:**
+- nasion area missing in most MRIs in the Chinese database, is this a problem? (sent segmentation results to Robert, waiting on reply)
+- need to realign nifti MRI to BTi format (step 1) before marking fiducials? or just set cfg.coordsys = 'bti' when calling ft_volumerealign? Ask Robert to have a look at my script.
 
 ## Wed 5 Sep, 10am
 Location: RA 11 & 12
 
 Agenda:
 - Set up fieldtrip on those computers
-- Give them a sample MRI database for practice
+- Give them a sample MRI database for practice (20 MRIs each)
 - Demo scripts
