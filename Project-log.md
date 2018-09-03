@@ -40,7 +40,8 @@ https://brainder.org/2012/09/23/the-nifti-file-format/
 ## Wed 5 Sep, 10am
 Location: RA 11 & 12
 
-Agenda:
+Plans:
 - Set up fieldtrip on those computers
-- Give them a sample MRI database for practice (20 MRIs each)
 - Demo scripts
+- Give them a sample MRI database for practice (20 MRIs each).  
+Important to check left/right side of x-axis: 0 is on the left.
