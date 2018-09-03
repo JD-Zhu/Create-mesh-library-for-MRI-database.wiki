@@ -14,8 +14,8 @@ Intros, overview of project, explain task (first step is marking fiducials) & de
   Need to complete 32 hours by early November (i.e. ~10 weeks).
 
 **TODO:**
-- set up scripts  
-- find out about lab induction (Lesley: not needed)
+- set up scripts _[Done]_  
+- find out about lab induction _[Lesley: not needed]_
 
 **My progress:**
 1. Which side is left and which side is right?  
@@ -32,7 +32,7 @@ How to read the xyzt_units field? (see comments section for a detailed example)
 https://brainder.org/2012/09/23/the-nifti-file-format/
 
 
-**Questions:**
+**REMAINING QUESTIONS:**
 - nasion area missing in most MRIs in the Chinese database, is this a problem? (sent segmentation results to Robert, waiting on reply)
 - need to realign nifti MRI to BTi format (step 1) before marking fiducials? or just set cfg.coordsys = 'bti' when calling ft_volumerealign? Ask Robert to have a look at my script.
 
