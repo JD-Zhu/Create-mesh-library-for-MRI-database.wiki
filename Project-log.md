@@ -22,12 +22,12 @@ Intros, overview of project, explain task (first step is marking fiducials) & de
 A: Nifti format uses the RAS orientation:
      - The x-axis increases from left to right _[also confirmed by authors of the database]_  
      - The y-axis increases from posterior to anterior  
-     - The z-axis increases from inferior to superior
+     - The z-axis increases from inferior to superior  
 https://brainder.org/2012/09/23/the-nifti-file-format/  
 http://www.fieldtriptoolbox.org/faq/how_are_the_different_head_and_mri_coordinate_systems_defined  
 
 2. Warning: the estimated units are not very decisive, assuming that the units are "mm"  
-A: The information on units is contained in mri.hdr.niftihdr.xyzt_units (where "mri" is the output of ft_read_mri). Here the unit is "mm" - so all good.
+A: The information on units is contained in mri.hdr.niftihdr.xyzt_units (where "mri" is the output of ft_read_mri). Here the unit is "mm" - so all good.  
 How to read the xyzt_units field? (see comments section for a detailed example)  
 https://brainder.org/2012/09/23/the-nifti-file-format/
 
