@@ -34,7 +34,8 @@ https://brainder.org/2012/09/23/the-nifti-file-format/
 
 **REMAINING QUESTIONS:**
 - nasion area missing in most MRIs in the Chinese database, is this a problem? (sent segmentation results to Robert, waiting on reply)
-- need to realign nifti MRI to BTi format (step 1) before marking fiducials? or just set cfg.coordsys = 'bti' when calling ft_volumerealign? Ask Robert to have a look at my script.
+- need to realign nifti MRI to BTi format (step 1) before marking fiducials? or just set cfg.coordsys = 'bti' when calling ft_volumerealign? 
+- Ask Robert to have a look at my script. Make sure the output will work with MEMES.
 
 ## Wed 5 Sep, 10am
 Location: RA 11 & 12
