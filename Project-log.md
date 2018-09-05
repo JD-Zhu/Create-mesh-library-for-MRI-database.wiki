@@ -32,11 +32,6 @@ How to read the xyzt_units field? (see comments section for a detailed example)
 https://brainder.org/2012/09/23/the-nifti-file-format/
 
 
-**REMAINING QUESTIONS:**
-- nasion area missing in most MRIs in the Chinese database, is this a problem? (sent segmentation results to Robert, waiting on reply)
-- need to realign nifti MRI to BTi format (step 1) before marking fiducials? or just set cfg.coordsys = 'bti' when calling ft_volumerealign? 
-- Ask Robert to have a look at my script. Make sure the output will work with MEMES.
-
 ## Wed 5 Sep, 10am
 Location: RA 11 & 12
 
@@ -45,6 +40,17 @@ Plans:
 - Demo scripts
 - Give them a sample MRI database for practice (20 MRIs each).  
 Important to check left/right side of x-axis: 0 is on the left.
+
+Outcome:
+All completed. 
+
+
+**TODO - Ask Robert (Thu arvo):**
+- nasion area missing in most MRIs in the Chinese database, is this a problem? (sent segmentation results to Robert, waiting on reply)
+- need to realign nifti MRI to BTi format (step 1) before marking fiducials? or just set cfg.coordsys = 'bti' when calling ft_volumerealign? 
+- How to do quality check?
+- Ask Robert to have a look at my script & the marking results from today (on my thumb drive). Make sure the output will work with MEMES.
+
 
 ## Next time
 Give them the rest of the SLIM database.
