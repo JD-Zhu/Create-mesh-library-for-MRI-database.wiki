@@ -45,3 +45,6 @@ Plans:
 - Demo scripts
 - Give them a sample MRI database for practice (20 MRIs each).  
 Important to check left/right side of x-axis: 0 is on the left.
+
+## Next time
+Give them the rest of the SLIM database.
