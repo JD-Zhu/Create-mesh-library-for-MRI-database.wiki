@@ -46,14 +46,14 @@ All completed.
 <br><br>
 
 **Meeting with Robert (Fri 7 Sep, 4:30pm)**
-- nasion area missing in most MRIs in the Chinese database, is this a problem?  
+_- nasion area missing in most MRIs in the Chinese database, is this a problem?  _
 A: The segmentation plot looks ok - should work just fine! We just need to exclude the corresponding points (e.g. all points below nasion) from the Polhemus data we collected, so that it won't try to match those points.  
-- need to realign nifti MRI to BTi format (step 1) before marking fiducials? or just set cfg.coordsys = 'bti' when calling ft_volumerealign?  
+_- need to realign nifti MRI to BTi format (step 1) before marking fiducials? or just set cfg.coordsys = 'bti' when calling ft_volumerealign?_  
 A: Depends on the input MRI. Sometimes they are rotated 90 degrees (i.e. head is not upright). In this case, we convert it to BTi format (Step 1) so that the coordinates will be referenced against nas/lpa/rpa (i.e. now the head will be upright).  
-- How to do quality check?  
+_- How to do quality check?  _
 A: Grab a typical .hsp file (i.e. digitised headshape). Plot the MRI in 3D, and overlay the headshape points onto it. 
 See "create_mesh_library.m" OR "create_child_template_data.m" on github.  
-- Ask Robert to have a look at my script & the marking results from practice session (on my thumb drive). Make sure the output will work with MEMES.  
+_- Ask Robert to have a look at my script & the marking results from practice session (on my thumb drive). Make sure the output will work with MEMES.  _
 A: Robert will set up a proper script on Monday (10 Sep). We'll run it through 1 MRI to make sure it works.  
 
 
