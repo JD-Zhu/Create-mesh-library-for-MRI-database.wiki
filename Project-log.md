@@ -1,20 +1,3 @@
-Project description:
-- Prepare MRI databases for use with MEMES (https://github.com/Macquarie-MEG-Research/MEMES)
-- For each MRI scan in the database, create a mesh (i.e. scalp surface), which will be used for matching with Polhemus data (i.e. digitised head surface) from each MEG subject to select a winner MRI. Also compute a headmodel and sourcemodel, to be used in MEG source reconstruction.
-
-MRI databases to work on:
-- SWU SLIM (Chinese database, 574 T1-structural, defaced)
-- Cam-CAN (653 T1-structural, defaced) _[applied for access on 31 Aug, can take up to 4 weeks]_  
-
-Steps (from Robert):
-1. Realign the MRI into BTI coordinate system  
-2. Mark fiducial points (save this information for later)  
-3. Segment the original MRI (scalp) and apply the transforms from steps 1+2 to create your mesh  
-4. Segment the original MRI (brain)  
-5. Create singleshell headmodel and apply the transforms from steps 1+2  
-6. Create 5/8/10mm sourcemodel aligned to MNI space from the original MRI and apply the transforms in 1+2  
-7. If you want to be extra fancy you could create a 3D cortical mesh in Freesurfer (definitely not necessary but interesting nonetheless).  
-
 ## Fri 24 Aug, 10am
 First meeting with PACE students (Josh & Emily, both are CogSci undergrads).  
 Intros, overview of project, explain task (first step is marking fiducials) & demo, tour of department.
@@ -35,8 +18,9 @@ A: Nifti format uses the RAS orientation:
      - The z-axis increases from inferior to superior  
 https://brainder.org/2012/09/23/the-nifti-file-format/  
 http://www.fieldtriptoolbox.org/faq/how_are_the_different_head_and_mri_coordinate_systems_defined  
+_**Note: this does not mean you should mark the "0" side of x-axis as left. In fact, the image should be treated as flipped (i.e. radiological convention) when marking fiducials! To be sure you have marked the left/right side correctly, use ft_determine_coordsys to plot the MRI in 3D - if it's upside down, then you've marked incorrectly. **_
 
-2. Warning: the estimated units are not very decisive, assuming that the units are "mm"  
+2. "Warning: the estimated units are not very decisive, assuming that the units are mm"  
 A: The information on units is contained in mri.hdr.niftihdr.xyzt_units (where "mri" is the output of ft_read_mri). Here the unit is "mm" - so all good.  
 How to read the xyzt_units field? (see comments section for a detailed example)  
 https://brainder.org/2012/09/23/the-nifti-file-format/
