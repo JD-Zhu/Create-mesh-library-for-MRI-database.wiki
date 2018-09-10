@@ -56,5 +56,7 @@ A: Robert will set up a proper script on Monday (10 Sep). We'll run it through 1
 
 
 ## Next time (Tue 11 Sep, 10am)
-- Give them: updated script & remaining MRI scans
-- Important: Left/right-side needs to be reversed!
+- updated script & remaining MRI scans
+- 2 changes: 
+   - Need to move the script from one subject folder to the next
+   - Left/right-side needs to be reversed!
