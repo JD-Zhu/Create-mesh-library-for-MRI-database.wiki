@@ -18,7 +18,7 @@ A: Nifti format uses the RAS orientation:
      - The z-axis increases from inferior to superior  
 https://brainder.org/2012/09/23/the-nifti-file-format/  
 http://www.fieldtriptoolbox.org/faq/how_are_the_different_head_and_mri_coordinate_systems_defined  
-_**Note: this does not mean you should mark the "0" side of x-axis as left. In fact, the image should be treated as flipped (i.e. radiological convention) when marking fiducials! To be sure you have marked the left/right side correctly, use ft_determine_coordsys to plot the MRI in 3D - if it's upside down, then you've marked incorrectly. **_
+_**Note: this does not mean you should mark the "0" side of x-axis as left. In fact, the image should be treated as flipped (i.e. radiological convention) when marking fiducials! To be sure you have marked the left/right side correctly, use ft_determine_coordsys to plot the MRI in 3D - if it's upside down, then you've marked incorrectly.**_
 
 2. "Warning: the estimated units are not very decisive, assuming that the units are mm"  
 A: The information on units is contained in mri.hdr.niftihdr.xyzt_units (where "mri" is the output of ft_read_mri). Here the unit is "mm" - so all good.  
@@ -42,13 +42,13 @@ All completed.
 **Meeting with Robert (Fri 7 Sep, 4:30pm):**
 <br><br>
 _- nasion area missing in most MRIs in the Chinese database, is this a problem?_  
-A: The segmentation plot looks ok - should work just fine! We just need to exclude the corresponding points (e.g. all points below nasion) from the Polhemus data we collected, so that it won't try to match those points.
+A: The segmentation plot looks ok - should work just fine! We just need to exclude the corresponding points (e.g. all points below nasion) from the Polhemus data we collected, so that it won't try to match those points. I didn't digitise any points on the face anyway, so we might not need to exclude anything.
 <br><br>
 _- need to realign nifti MRI to BTi format (step 1) before marking fiducials? or just set cfg.coordsys = 'bti' when calling ft_volumerealign?_  
 A: Depends on the input MRI. Sometimes they are rotated 90 degrees (i.e. head is not upright). In this case, we convert it to BTi format (Step 1) so that the coordinates will be referenced against nas/lpa/rpa (i.e. now the head will be upright).
 <br><br>
 _- How to do quality check?_  
-A: Grab a typical .hsp file (i.e. digitised headshape). Plot the MRI in 3D, and overlay the headshape points onto it. 
+A: Grab a typical .hsp file (i.e. digitised headshape). Plot the MRI in 3D (ft_determine_coordsys), and overlay the headshape points onto it (ft_plot_headshape).  
 See "create_mesh_library.m" OR "create_child_template_data.m" on github.
 <br><br>
 _- Ask Robert to have a look at my script & the marking results from practice session (on my thumb drive). Make sure the output will work with MEMES._  
