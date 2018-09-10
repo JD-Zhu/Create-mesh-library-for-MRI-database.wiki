@@ -1,6 +1,9 @@
+Project aim:
+- Prepare MRI databases for use with MEMES (https://github.com/Macquarie-MEG-Research/MEMES)  
+
 Project description:
-- Prepare MRI databases for use with MEMES (https://github.com/Macquarie-MEG-Research/MEMES)
-- For each MRI scan in the database, create a mesh (i.e. scalp surface), which will be used for matching with Polhemus data (i.e. digitised head surface) from each MEG subject to select a winner MRI. Also compute a headmodel and sourcemodel, to be used in MEG source reconstruction.
+- For each MRI scan in the database, create a mesh (i.e. scalp surface). This will be used for matching with Polhemus data (i.e. digitised head surface) collected from each MEG participant, to select a winner MRI for that participant.  
+- Later on, we will also compute a headmodel and sourcemodel for each MRI scan, to be used in MEG source reconstruction.
 
 MRI databases to work on:
 - SWU SLIM (Chinese database, 574 T1-structural, defaced)
