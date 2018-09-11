@@ -65,4 +65,4 @@ Location: RA 11 & 12
 
 **Problems encountered:**
 - ft_plot_headshape crashes sometimes (Matlab 2013b). Sometimes rerun works, sometimes it doesn't.  
-*Solution:* if it keeps crashing, comment out this line (i.e. don't plot the headshape), only plot MRI and sensor locations.
+*Solution:* if it keeps crashing, comment out this line (i.e. don't plot the headshape, only plot MRI and sensor locations).
