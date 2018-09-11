@@ -55,8 +55,9 @@ _- Ask Robert to have a look at my script & the marking results from practice se
 A: Robert will set up a proper script on Monday (10 Sep). We'll run it through 1 MRI to make sure it works.  
 
 
-## Next time (Tue 11 Sep, 10am)
-- updated script & remaining MRI scans
+## Tue 11 Sep, 10am
+Location: RA 11 & 12  
+- copy to RA computers: updated script & all MRI scans in SLIM database
 - 3 changes:
    - Left/right-side needs to be reversed!
    - Added quality check steps
