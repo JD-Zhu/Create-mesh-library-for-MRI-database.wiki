@@ -17,8 +17,11 @@ A: Nifti format uses the RAS orientation:
      - The y-axis increases from posterior to anterior  
      - The z-axis increases from inferior to superior  
 https://brainder.org/2012/09/23/the-nifti-file-format/  
-http://www.fieldtriptoolbox.org/faq/how_are_the_different_head_and_mri_coordinate_systems_defined  
-_**Note: this does not mean you should mark the "0" side of x-axis as left. In fact, the image should be treated as flipped (i.e. radiological convention) when marking fiducials! To be sure you have marked the left/right side correctly, use ft_determine_coordsys to plot the MRI in 3D - if it's upside down, then you've marked incorrectly.**_
+http://www.fieldtriptoolbox.org/faq/how_are_the_different_head_and_mri_coordinate_systems_defined
+
+**Note: _This does not mean you should mark the "0" side of x-axis as left. In fact, FieldTrip displays a flipped image (i.e. in radiological convention)! To be sure you have marked the left/right side correctly, use ft_determine_coordsys to plot the MRI in 3D - if it's upside down, then you've marked incorrectly._**  
+
+**_You can also check in MRIcron - it automatically reads the orientation info from the Nifti header & labels L/R when displaying the MRI. These labels can be trusted._**  
 
 2. "Warning: the estimated units are not very decisive, assuming that the units are mm"  
 A: The information on units is contained in mri.hdr.niftihdr.xyzt_units (where "mri" is the output of ft_read_mri). Here the unit is "mm" - so all good.  
