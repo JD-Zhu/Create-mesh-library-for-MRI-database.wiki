@@ -73,5 +73,6 @@ Location: RA 11 & 12
 **Q & A**
 - Why are the initial_realign images all showing the head tilted forward? Is this correct?  
 
-A: because of the way the BTi coordinate system is defined. The nasion is usually higher than the lpa/rpa in an upright head, so to bring the x-axis horizontal, it's normal for the head to tilt forward. http://www.fieldtriptoolbox.org/faq/how_are_the_different_head_and_mri_coordinate_systems_defined#details_of_the_4dbti_coordinate_system  
+A: because of the way the BTi coordinate system is defined. The nasion is usually higher than the lpa/rpa in an upright head, so to bring the x-axis horizontal, it's normal for the head to tilt forward. http://www.fieldtriptoolbox.org/faq/how_are_the_different_head_and_mri_coordinate_systems_defined#details_of_the_4dbti_coordinate_system
+
 Paul suggested checking the fieldtrip definition of lpa/rpa, as these definitions might vary between different software. http://www.fieldtriptoolbox.org/faq/how_are_the_lpa_and_rpa_points_defined It seems that fieldtrip doesn't endorse a particular definition, as long as you are aware of which definition you are using and use it consistently throughout.
