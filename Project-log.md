@@ -3,7 +3,7 @@ First meeting with PACE students (Josh & Emily, both are CogSci undergrads).
 Intros, overview of project, explain task (first step is marking fiducials) & demo, tour of department.
 
 **Work arrangement:**  
-  Every Wednesday, on site (in RA room or analysis room).  
+  Every Tue/Wed, on site (in RA room or analysis room).  
   Need to complete 32 hours by early November (i.e. ~10 weeks).
 
 **TODO:**
@@ -21,7 +21,7 @@ http://www.fieldtriptoolbox.org/faq/how_are_the_different_head_and_mri_coordinat
 
 **Note: _This does not mean you should mark the "0" side of x-axis as left. In fact, FieldTrip displays a flipped image (i.e. in radiological convention)! To be sure you have marked the left/right side correctly, use ft_determine_coordsys to plot the MRI in 3D - if it's upside down, then you've marked incorrectly._**  
 
-**_You can also check in MRIcron - it automatically reads the orientation info from the Nifti header & labels L/R when displaying the MRI. These labels can be trusted._**  
+**_You can also check in MRIcron - it automatically reads the orientation info from the Nifti header & labels L/R when displaying the MRI. These labels can be trusted. I've compared the MRI displayed in MRIcron and in Fieldtrip, it shows that FieldTrip is displaying the left side on the right (and vice versa)._**  
 
 2. "Warning: the estimated units are not very decisive, assuming that the units are mm"  
 A: The information on units is contained in mri.hdr.niftihdr.xyzt_units (where "mri" is the output of ft_read_mri). Here the unit is "mm" - so all good.  
@@ -69,3 +69,9 @@ Location: RA 11 & 12
 **Problems encountered:**
 - ft_plot_headshape crashes sometimes (Matlab 2013b). Sometimes rerun works, sometimes it doesn't.  
 *Solution:* if it keeps crashing, comment out this line (i.e. don't plot the headshape, only plot MRI and sensor locations).
+
+**Q & A**
+- Why are the initial_realign images all showing the head tilted forward? Is this correct?  
+
+A: because of the way the BTi coordinate system is defined. The nasion is usually higher than the lpa/rpa in an upright head, so to bring the x-axis horizontal, it's normal for the head to tilt forward. http://www.fieldtriptoolbox.org/faq/how_are_the_different_head_and_mri_coordinate_systems_defined#details_of_the_4dbti_coordinate_system  
+Paul suggested checking the fieldtrip definition of lpa/rpa, as these definitions might vary between different software. http://www.fieldtriptoolbox.org/faq/how_are_the_lpa_and_rpa_points_defined It seems that fieldtrip doesn't endorse a particular definition, as long as you are aware of which definition you are using and use it consistently throughout.
