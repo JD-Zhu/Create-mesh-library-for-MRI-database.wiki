@@ -76,3 +76,8 @@ Location: RA 11 & 12
 A: because of the way the BTi coordinate system is defined. The nasion is usually higher than the lpa/rpa in an upright head, so to bring the x-axis horizontal, it's normal for the head to tilt forward. http://www.fieldtriptoolbox.org/faq/how_are_the_different_head_and_mri_coordinate_systems_defined#details_of_the_4dbti_coordinate_system
 
 Paul suggested checking the fieldtrip definition of lpa/rpa, as these definitions might vary between different software. http://www.fieldtriptoolbox.org/faq/how_are_the_lpa_and_rpa_points_defined It seems that fieldtrip doesn't endorse a particular definition, as long as you are aware of which definition you are using and use it consistently throughout.
+
+## Fri 21 Sep: Meeting with Robert
+Worked on new script ("create_headmodel_sourcemodel.m") to create headmodel & sourcemodel for each MRI in the database, based on mri_realigned (produced from the manual steps in "mark_fiducials.m"). 
+- testing out the new script on the first 193 MRIs that have already been marked => results are saved to "D:\Judy\PACE\SLIM-database-marked\" on Analysis Computer 5
+- Robert will modify MEMES script ("MEMES2.m") on Monday, so that it can work with any MRI database (at the moment it's customised for the HCP database)
