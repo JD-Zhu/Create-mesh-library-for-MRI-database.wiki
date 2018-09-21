@@ -54,7 +54,7 @@ _- How to do quality check?_
 A: Grab a typical .hsp file (i.e. digitised headshape). Plot the MRI in 3D (ft_determine_coordsys), and overlay the headshape points onto it (ft_plot_headshape).  
 See "create_mesh_library.m" OR "create_child_template_data.m" on github.
 <br><br>
-_- Ask Robert to have a look at my script & the marking results from practice session (on my thumb drive). Make sure the output will work with MEMES._  
+_- Ask Robert to have a look at my script & the marking results from practice session. Make sure the output will work with MEMES._  
 A: Robert will set up a proper script on Monday (10 Sep). We'll run it through 1 MRI to make sure it works.  
 
 
