@@ -81,3 +81,11 @@ Paul suggested checking the fieldtrip definition of lpa/rpa, as these definition
 Worked on new script ("create_headmodel_sourcemodel.m") to create headmodel & sourcemodel for each MRI in the database, based on mri_realigned (produced from the manual steps in "mark_fiducials.m"). 
 - testing out the new script on the first 193 MRIs that have already been marked => results are saved to "D:\Judy\PACE\SLIM-database-marked\" on Analysis Computer 5
 - Robert will modify MEMES script ("MEMES2.m") on Monday, so that it can work with any MRI database (at the moment it's customised for the HCP database)
+
+## Fri 5 Oct: After various discussions with Robert & Paul
+- Robert has created MEMES3.m to work with any generic MRI database. He also fixed an issue that messes up the sensor locations when two adjacent marker coils are bad. MEMES3 is all working well now.
+- A number of MRIs in the SLIM database generated meshes with holes during scalp segmentation. So far, around 30% had holes:
+   - half of these had quite small holes, these meshes are probably fine especially if the holes are in the lower half of the head, where we did not collect any headshape points)
+   - the remaining half (i.e. 15%) had larger holes / forehead chopped off, these would cause a problem during coreg & need to be removed from the MRI database
+
+After reporting to Paul, we decided we can forgo all 30% of them (i.e. we throw out scans with any holes / other problems), as we will still have 300+ scans to use.
