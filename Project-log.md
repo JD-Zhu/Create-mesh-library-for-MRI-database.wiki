@@ -92,6 +92,6 @@ After reporting to Paul, we decided we can forgo all 30% of them (i.e. we throw 
 
 ## Tue 16 Oct - final MRI/mesh database completed!
 
-Have now identified all meshes with holes / forehead chopped off / other weirdness, and removed all of these from the processed MRI database ("SLIM-completed" folder). This leaves us with **294 final scans in the database** (out of a total of 488) (i.e. 194 were removed).  
+Have now identified all meshes with holes / forehead chopped off / other weirdness, and removed all of these from the processed MRI database ("SLIM-completed" folder). This leaves us with **294 final scans in the database** (out of a total of 487) (i.e. 193 were removed).  
 
 We have an additional 86 _marked _scans available, but Josh found most of these (78 of them) to be problematic. We can extract the 6 ok ones from this set if needed. Located on M3 HDD at "E:\PACE\SLIM-database-marked\20181016_Josh_total86[new]", the associated list of bad scans is in the same folder.
